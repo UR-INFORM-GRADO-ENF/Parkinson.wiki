@@ -1,0 +1,2 @@
+![](https://github.com/UR-INFORM-GRADO-ENF/Parkinson/blob/master/Captura%204.PNG)
+En esta diapositiva se iban a explicar los principales síntomas de la enfermedades y diferenciar los dos grupos de síntomas principales. 
